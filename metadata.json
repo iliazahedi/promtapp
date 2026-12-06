@@ -1,0 +1,6 @@
+{
+  "name": "PROMPTFORGE — AI Prompt Architect",
+  "description": "Advanced AI Prompt Engineering, Multi-Model Adaptation, Quality Analysis, and Optimization Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
